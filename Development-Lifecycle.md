@@ -19,6 +19,8 @@ Zo ziet het er dan uit:
 
 <img src="https://user-images.githubusercontent.com/112859814/199456647-e79de6d2-a982-4f17-89d5-471081c949de.png" alt="Voorbeeld eigen focusstijl" width=50%/>
 
+Ook heb ik de kleur van de `:hover` over de navigatie aangepast. Deze kleur had een slecht contrast met de achtergrond. De kleur van de `:hover` is nu dezelfde kleur als die van de `:focus`.
+
 # Testen
 
 **Kleurcontrast**
