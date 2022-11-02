@@ -50,6 +50,11 @@ De screenreader werkte opzich goed, maar sommige onderdelen waren niet duidelijk
 
 Ik ben blij met mijn zelfgemaakte focus. Hij werkt goed, is duidelijk en past op deze manier bij de huisstijl. Ook met een screenreader gaat het beter. Het is nog niet optimaal, maar dat kan ook komen doordat de screenreader van Windows niet geweldig is.
 
+Na alle aanpassingen heb ik opnieuw een lighthouse test gedaan. Nu heeft de pagina 3 onderdelen meer kunnen testen en ook deze zijn goed.
+
+<img src="https://user-images.githubusercontent.com/112859814/199461765-cf59c4e8-4075-4415-9948-0bac51e489c6.png" alt="Lighthouse test na aanpassingen" width=25%/>
+
+
 # Integreren
 
 Alles is opgeslagen in GitHub en live gezet. De website is te zien via de link op mijn homepagina.
