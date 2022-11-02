@@ -7,6 +7,13 @@
 
 # Bouwen
 
+Om de toegankelijkheid op mijn pagina te verbeteren heb ik zelf een focus style gemaakt. Deze is in de kleur van de huisstijl en valt erg op door het contrast met de paarse kleur van de pagina. Dit is de code:
+
+`:focus {
+  outline: 2px solid var(--accent-color);
+  border-radius: 0.2rem;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}`
 
 # Testen
 
@@ -26,7 +33,7 @@ Ook heb ik een lighthouse test gedaan. De resultaten zie je hier:
 
 Daarnaast werkt de site prima als je er met 'tab' doorheen gaat. Er verschijnt een focus rand bij het onderdeel waar je bent.
 
-Met een screenreader werkt alles zoals ik had verwacht. Aan de navigatie tabjes heb ik nog een `aria-label` toegevoegd ter verduidelijking.
+Met een screenreader werkt alles zoals ik had verwacht. Aan de route linkjes heb ik nog een `aria-label` toegevoegd ter verduidelijking.
 
 # Integreren
 
