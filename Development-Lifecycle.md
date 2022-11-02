@@ -15,6 +15,10 @@ Om de toegankelijkheid op mijn pagina te verbeteren heb ik zelf een focus style 
   box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
 }`
 
+Zo ziet het er dan uit:
+
+<img src="https://user-images.githubusercontent.com/112859814/199456647-e79de6d2-a982-4f17-89d5-471081c949de.png" alt="Voorbeeld eigen focusstijl" width=50%/>
+
 # Testen
 
 **Kleurcontrast**
